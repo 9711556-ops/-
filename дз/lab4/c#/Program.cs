@@ -1,5 +1,10 @@
 ﻿using System;
-
+namespace Дз1
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
 int[,] testMatrix =
 {
     { 2, 4, 1 },
@@ -20,4 +25,7 @@ int columnsCount = testMatrix.GetLength(1);
 for (int col = 0; col < columnsCount; col++)
 {
     Console.WriteLine($"Добуток елементів у стовпці з індексом {col}: {matrix[col]}");
+}
+        }
+    }
 }
