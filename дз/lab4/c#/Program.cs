@@ -14,17 +14,17 @@ int[,] testMatrix =
 
 MatrixArray matrix = new MatrixArray(testMatrix);
 
-Console.WriteLine("Початковий масив:");
+Console.WriteLine("Initial matrix:");
 matrix.PrintMatrix();
 Console.WriteLine("\n\n");
 
-Console.WriteLine($"Середнє значення всіх елементів масиву: {matrix.Average:F5}");
+Console.WriteLine($"Average value of all array elements: {matrix.Average:F5}");
 Console.WriteLine("\n\n");
 
 int columnsCount = testMatrix.GetLength(1);
 for (int col = 0; col < columnsCount; col++)
 {
-    Console.WriteLine($"Добуток елементів у стовпці з індексом {col}: {matrix[col]}");
+    Console.WriteLine($"Product of elements in column with index {col}: {matrix[col]}");
 }
         }
     }
